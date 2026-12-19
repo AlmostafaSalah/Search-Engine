@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini Search Engine</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand">⌕ <span>Findly</span></div><div class="tag">Information Retrieval · Course Project</div></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR PERSONAL DOCUMENT SEARCH</p><h1>Find the right<br><em>information.</em></h1>
+<p class="sub">Search across a curated collection of 60+ computer science and AI documents.</p>
+<div class="searchbox"><input id="query" placeholder="Try: DBSCAN clustering or FastAPI..." autocomplete="off"><button id="searchBtn">Search <b>→</b></button></div>
+<div class="controls">
+<label>Ranking method <select id="method"><option value="bm25">BM25</option><option value="tfidf">TF-IDF</option><option value="boolean">Boolean</option></select></label>
+<label id="operatorWrap" class="hidden">Boolean operator <select id="operator"><option>AND</option><option>OR</option></select></label>
+<label>Results <select id="limit"><option>5</option><option selected>10</option><option>20</option></select></label>
+</div>
+<div class="examples">POPULAR SEARCHES <button class="chip">machine learning</button><button class="chip">inverted index</button><button class="chip">Python functions</button><button class="chip">FastAPI</button></div>
+</section>
+<section class="results-section"><div class="results-head"><h2>Search results</h2><span id="status">Enter a query to begin</span></div><div id="results"></div></section>
+<section class="metrics"><div><p class="eyebrow">COLLECTION OVERVIEW</p><h2>Built to explore.</h2><p class="sub">A compact search engine with indexing, retrieval, ranking and evaluation.</p></div>
+<div class="stat"><strong id="docCount">—</strong><span>Documents</span></div><div class="stat"><strong id="termCount">—</strong><span>Unique terms</span></div><div class="stat"><strong id="queryCount">—</strong><span>Test queries</span></div></section>
+<section class="evaluation"><div class="results-head"><div><p class="eyebrow">RANKING QUALITY</p><h2>Evaluation dashboard</h2></div><div><select id="evalMethod"><option value="bm25">BM25</option><option value="tfidf">TF-IDF</option></select> <button id="evalBtn" class="smallbtn">Run evaluation</button></div></div><div id="evalResult" class="evalbox">Run evaluation to view Precision@K, Recall@K, AP and MAP.</div></section>
+</main><footer>Findly · Educational Information Retrieval Search Engine</footer>
+<script src="/static/app.js"></script>
+</body></html>

@@ -1,0 +1,312 @@
+[
+  {
+    "id": "python_basics",
+    "title": "Python Basics",
+    "body": "Python is a high level programming language used for scripting automation data analysis and software development. It has readable syntax variables data types loops functions and modules."
+  },
+  {
+    "id": "python_functions",
+    "title": "Python Functions",
+    "body": "Functions organize reusable Python code. A function can accept parameters return values and help divide a program into smaller maintainable parts."
+  },
+  {
+    "id": "python_oop",
+    "title": "Object Oriented Programming in Python",
+    "body": "Object oriented programming models software with classes and objects. Python supports encapsulation inheritance polymorphism and constructors."
+  },
+  {
+    "id": "python_collections",
+    "title": "Python Collections",
+    "body": "Python collections include lists tuples sets and dictionaries. They store groups of values and support different access and update operations."
+  },
+  {
+    "id": "python_exceptions",
+    "title": "Python Exception Handling",
+    "body": "Exception handling uses try except else and finally blocks to manage runtime errors and keep applications reliable."
+  },
+  {
+    "id": "python_files",
+    "title": "Working with Files in Python",
+    "body": "Python file handling reads and writes text and binary files. The with statement manages file resources safely."
+  },
+  {
+    "id": "python_modules",
+    "title": "Python Modules and Packages",
+    "body": "Modules organize Python definitions in files while packages group related modules. Imports allow code reuse across projects."
+  },
+  {
+    "id": "python_virtualenv",
+    "title": "Python Virtual Environments",
+    "body": "Virtual environments isolate project dependencies. Tools such as venv and pip help install packages without changing the global Python environment."
+  },
+  {
+    "id": "python_testing",
+    "title": "Testing Python Applications",
+    "body": "Unit testing checks small pieces of code. The unittest and pytest frameworks help detect defects and improve software quality."
+  },
+  {
+    "id": "python_debugging",
+    "title": "Debugging Python Code",
+    "body": "Debugging identifies and fixes program errors. Print statements breakpoints stack traces and logging help locate problems."
+  },
+  {
+    "id": "data_analysis",
+    "title": "Introduction to Data Analysis",
+    "body": "Data analysis transforms raw data into useful information through cleaning exploration statistics visualization and interpretation."
+  },
+  {
+    "id": "pandas",
+    "title": "Pandas for Data Analysis",
+    "body": "Pandas provides Series and DataFrame structures for tabular data. It supports filtering grouping merging missing values and reading CSV files."
+  },
+  {
+    "id": "numpy",
+    "title": "NumPy Arrays",
+    "body": "NumPy provides fast multidimensional arrays and mathematical operations. It is a foundation for scientific computing in Python."
+  },
+  {
+    "id": "data_cleaning",
+    "title": "Data Cleaning",
+    "body": "Data cleaning handles missing values duplicates inconsistent formats and invalid records before analysis or modeling."
+  },
+  {
+    "id": "data_visualization",
+    "title": "Data Visualization",
+    "body": "Charts communicate patterns in data. Bar charts histograms scatter plots and line charts reveal comparisons distributions and trends."
+  },
+  {
+    "id": "statistics",
+    "title": "Statistics for Data Science",
+    "body": "Descriptive statistics summarize data using mean median mode variance and standard deviation. Probability supports reasoning under uncertainty."
+  },
+  {
+    "id": "sql_basics",
+    "title": "SQL Basics",
+    "body": "SQL queries relational databases using SELECT WHERE ORDER BY and GROUP BY. SQL is widely used to retrieve and manage structured data."
+  },
+  {
+    "id": "database_design",
+    "title": "Database Design",
+    "body": "Database design defines tables relationships keys and constraints. Normalization reduces duplicated data and improves consistency."
+  },
+  {
+    "id": "data_warehousing",
+    "title": "Data Warehousing",
+    "body": "A data warehouse integrates historical information from multiple sources for reporting analytics and business intelligence."
+  },
+  {
+    "id": "etl",
+    "title": "ETL Pipelines",
+    "body": "ETL means extract transform and load. Pipelines collect data clean and transform it then load it into a destination system."
+  },
+  {
+    "id": "machine_learning",
+    "title": "Machine Learning Overview",
+    "body": "Machine learning algorithms learn patterns from data to make predictions or discover structure. Common types include supervised and unsupervised learning."
+  },
+  {
+    "id": "supervised_learning",
+    "title": "Supervised Learning",
+    "body": "Supervised learning trains a model with labeled examples. Classification predicts categories while regression predicts numerical values."
+  },
+  {
+    "id": "unsupervised_learning",
+    "title": "Unsupervised Learning",
+    "body": "Unsupervised learning discovers structure in unlabeled data. Clustering and dimensionality reduction are common techniques."
+  },
+  {
+    "id": "linear_regression",
+    "title": "Linear Regression",
+    "body": "Linear regression models relationships between variables and predicts continuous values by fitting a linear function."
+  },
+  {
+    "id": "logistic_regression",
+    "title": "Logistic Regression",
+    "body": "Logistic regression estimates class probabilities and is commonly used for binary classification tasks."
+  },
+  {
+    "id": "decision_trees",
+    "title": "Decision Trees",
+    "body": "Decision trees make predictions through a sequence of feature-based rules. They are interpretable and support classification and regression."
+  },
+  {
+    "id": "random_forest",
+    "title": "Random Forest",
+    "body": "Random forest combines many decision trees trained on sampled data and features to improve predictive performance and reduce overfitting."
+  },
+  {
+    "id": "svm",
+    "title": "Support Vector Machines",
+    "body": "Support vector machines find decision boundaries that separate classes. Kernel functions can model nonlinear relationships."
+  },
+  {
+    "id": "kmeans",
+    "title": "K Means Clustering",
+    "body": "K means partitions observations into k clusters by assigning points to nearby centroids and updating cluster centers."
+  },
+  {
+    "id": "dbscan",
+    "title": "DBSCAN Clustering",
+    "body": "DBSCAN is a density based clustering algorithm. It groups dense regions, identifies noise points, and does not require choosing the number of clusters."
+  },
+  {
+    "id": "model_evaluation",
+    "title": "Evaluating Machine Learning Models",
+    "body": "Model evaluation measures predictive quality. Accuracy precision recall F1 score and confusion matrices are common classification metrics."
+  },
+  {
+    "id": "cross_validation",
+    "title": "Cross Validation",
+    "body": "Cross validation estimates model generalization by splitting data into multiple training and validation folds."
+  },
+  {
+    "id": "overfitting",
+    "title": "Overfitting and Regularization",
+    "body": "Overfitting occurs when a model memorizes training data and performs poorly on new data. Regularization and validation help control it."
+  },
+  {
+    "id": "feature_engineering",
+    "title": "Feature Engineering",
+    "body": "Feature engineering creates useful input variables from raw data. Scaling encoding and feature selection can improve model performance."
+  },
+  {
+    "id": "deep_learning",
+    "title": "Deep Learning",
+    "body": "Deep learning uses neural networks with multiple layers to learn complex representations from large datasets."
+  },
+  {
+    "id": "neural_networks",
+    "title": "Neural Networks",
+    "body": "Neural networks contain connected layers of artificial neurons. Weights and activation functions transform inputs during learning."
+  },
+  {
+    "id": "cnn",
+    "title": "Convolutional Neural Networks",
+    "body": "Convolutional neural networks use convolution and pooling layers to learn spatial features, especially in image recognition."
+  },
+  {
+    "id": "rnn",
+    "title": "Recurrent Neural Networks",
+    "body": "Recurrent neural networks process sequences by maintaining information across time steps. They have been used for text and time series."
+  },
+  {
+    "id": "nlp",
+    "title": "Natural Language Processing",
+    "body": "Natural language processing enables computers to analyze and generate human language using tokenization embeddings language models and text classification."
+  },
+  {
+    "id": "tokenization",
+    "title": "Text Tokenization",
+    "body": "Tokenization splits text into smaller units such as words or subwords. It is a core preprocessing step in information retrieval and NLP."
+  },
+  {
+    "id": "text_preprocessing",
+    "title": "Text Preprocessing",
+    "body": "Text preprocessing cleans text by normalizing case removing noise and splitting content into tokens before indexing or modeling."
+  },
+  {
+    "id": "information_retrieval",
+    "title": "Information Retrieval",
+    "body": "Information retrieval finds relevant documents in a collection in response to a user query. Search engines commonly index and rank documents."
+  },
+  {
+    "id": "inverted_index",
+    "title": "Inverted Index",
+    "body": "An inverted index maps each term to the documents that contain it and often stores term frequencies and positions for efficient retrieval."
+  },
+  {
+    "id": "boolean_retrieval",
+    "title": "Boolean Retrieval",
+    "body": "Boolean retrieval combines query terms with operators such as AND and OR. It returns documents that satisfy the logical expression."
+  },
+  {
+    "id": "tfidf",
+    "title": "TF IDF Ranking",
+    "body": "TF IDF weights terms using term frequency and inverse document frequency. It gives higher importance to terms frequent in a document but rare across the collection."
+  },
+  {
+    "id": "bm25",
+    "title": "BM25 Ranking",
+    "body": "BM25 is a probabilistic ranking function used in search engines. It uses term frequency document frequency document length and adjustable k1 and b parameters."
+  },
+  {
+    "id": "precision_recall",
+    "title": "Precision and Recall",
+    "body": "Precision measures the fraction of retrieved documents that are relevant. Recall measures the fraction of all relevant documents that were retrieved."
+  },
+  {
+    "id": "average_precision",
+    "title": "Average Precision and MAP",
+    "body": "Average precision summarizes precision values at ranks where relevant documents appear. Mean average precision averages AP across multiple queries."
+  },
+  {
+    "id": "search_engine",
+    "title": "Search Engine Architecture",
+    "body": "A search engine typically includes document collection preprocessing indexing query processing ranking and result presentation components."
+  },
+  {
+    "id": "web_crawling",
+    "title": "Web Crawling",
+    "body": "A web crawler discovers and downloads web pages by following hyperlinks. Crawled pages can be cleaned and added to a search index."
+  },
+  {
+    "id": "fastapi",
+    "title": "FastAPI Framework",
+    "body": "FastAPI is a Python framework for building APIs. It uses type hints supports automatic OpenAPI documentation and provides asynchronous request handling."
+  },
+  {
+    "id": "rest_api",
+    "title": "REST API Design",
+    "body": "REST APIs expose resources through HTTP methods such as GET POST PUT and DELETE. JSON is commonly used for request and response data."
+  },
+  {
+    "id": "html",
+    "title": "HTML Fundamentals",
+    "body": "HTML defines the structure of web pages using elements such as headings paragraphs forms inputs buttons and links."
+  },
+  {
+    "id": "css",
+    "title": "CSS Styling",
+    "body": "CSS controls the appearance and layout of web pages. Flexbox grid typography spacing and responsive rules create usable interfaces."
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript for Web Interfaces",
+    "body": "JavaScript adds behavior to web pages. It can handle events send fetch requests update the DOM and display dynamic search results."
+  },
+  {
+    "id": "frontend_backend",
+    "title": "Frontend and Backend",
+    "body": "The frontend is the user interface while the backend handles application logic and data. APIs connect the two layers."
+  },
+  {
+    "id": "git",
+    "title": "Git Version Control",
+    "body": "Git tracks changes in source code using commits branches merges and history. It helps developers collaborate safely."
+  },
+  {
+    "id": "github",
+    "title": "GitHub Collaboration",
+    "body": "GitHub hosts Git repositories and supports pull requests issues actions and collaborative software development."
+  },
+  {
+    "id": "linux",
+    "title": "Linux Operating System",
+    "body": "Linux is an operating system widely used on servers and in development. The shell provides commands for files processes permissions and automation."
+  },
+  {
+    "id": "docker",
+    "title": "Docker Containers",
+    "body": "Docker packages applications and dependencies into containers. Containers make software deployment more consistent across environments."
+  },
+  {
+    "id": "cloud_computing",
+    "title": "Cloud Computing",
+    "body": "Cloud computing provides computing storage and networking resources over the internet with scalable on demand services."
+  },
+  {
+    "id": "aws",
+    "title": "Amazon Web Services",
+    "body": "AWS is a cloud platform offering services for compute storage databases networking machine learning and application deployment."
+  }
+]

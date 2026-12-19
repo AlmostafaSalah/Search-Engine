@@ -1,0 +1,82 @@
+[
+  {
+    "query": "python functions and object oriented programming",
+    "relevant": [
+      "python_functions",
+      "python_oop"
+    ]
+  },
+  {
+    "query": "cleaning and analyzing data with pandas",
+    "relevant": [
+      "data_analysis",
+      "pandas",
+      "data_cleaning"
+    ]
+  },
+  {
+    "query": "unsupervised clustering with DBSCAN",
+    "relevant": [
+      "unsupervised_learning",
+      "dbscan",
+      "kmeans"
+    ]
+  },
+  {
+    "query": "machine learning model evaluation precision recall",
+    "relevant": [
+      "machine_learning",
+      "model_evaluation",
+      "precision_recall"
+    ]
+  },
+  {
+    "query": "search engine inverted index ranking",
+    "relevant": [
+      "search_engine",
+      "information_retrieval",
+      "inverted_index"
+    ]
+  },
+  {
+    "query": "TF IDF and BM25 ranking methods",
+    "relevant": [
+      "tfidf",
+      "bm25",
+      "information_retrieval"
+    ]
+  },
+  {
+    "query": "text tokenization and preprocessing for NLP",
+    "relevant": [
+      "nlp",
+      "tokenization",
+      "text_preprocessing"
+    ]
+  },
+  {
+    "query": "build a web API using FastAPI",
+    "relevant": [
+      "fastapi",
+      "rest_api"
+    ]
+  },
+  {
+    "query": "HTML CSS JavaScript frontend interface",
+    "relevant": [
+      "html",
+      "css",
+      "javascript",
+      "frontend_backend"
+    ]
+  },
+  {
+    "query": "Git Docker Linux deployment tools",
+    "relevant": [
+      "git",
+      "docker",
+      "linux",
+      "cloud_computing"
+    ]
+  }
+]
